@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sala de Jordy y Isa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="contenedor-video">
+            <h1>❤️ SALA DE JORDY Y ISA ❤️</h1>
+            <input type="text" id="videoUrl" placeholder="Pega el link de YouTube aquí">
+            <button onclick="enviarAlServidor()">¡Reproducir!</button>
+            <br><br>
+            <div id="player"></div>
+        </div>
+
+        <div class="contenedor-chat">
+            <h3>Chat</h3>
+            <div id="mensajes"></div>
+            <input type="text" id="inputMensaje" placeholder="Escribe un mensaje...">
+            <button onclick="enviarMensaje()">Enviar</button>
+        </div>
+    </div>
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
